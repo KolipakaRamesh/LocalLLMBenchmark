@@ -1,0 +1,4 @@
+models:
+  - qwen2.5:7b
+  - llama3.2
+  - phi

@@ -1,0 +1,5 @@
+Explain the concept of machine learning in simple terms.
+What is the difference between supervised and unsupervised learning?
+Write a Python function to compute the Fibonacci sequence.
+Summarize the history of the internet in 3 sentences.
+What are the pros and cons of using microservices architecture?

@@ -1,0 +1,45 @@
+# =============================================================
+#  Local LLM Benchmark — .gitignore
+# =============================================================
+
+# --- Benchmark output (regenerated at runtime) ---------------
+results/results.json
+
+# --- Python ----------------------------------------------------
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.egg
+*.egg-info/
+dist/
+build/
+.eggs/
+*.whl
+
+# --- Virtual environments -------------------------------------
+venv/
+.venv/
+env/
+.env/
+
+# --- Environment variables ------------------------------------
+.env
+*.env.local
+
+# --- Streamlit cache ------------------------------------------
+.streamlit/
+
+# --- IDE / OS -------------------------------------------------
+.idea/
+.vscode/
+*.sublime-project
+*.sublime-workspace
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# --- Logs / temp ----------------------------------------------
+*.log
+*.tmp
+*.bak
